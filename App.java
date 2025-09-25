@@ -16,6 +16,5 @@ public class App {
         iphone2.berdering();
 
         iphone1.memory();
-        
     }
 }
